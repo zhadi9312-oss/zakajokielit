@@ -30,7 +30,7 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #2563eb;backgr
 </head>
 <body>
 <div class="wrap">
-  <img class="logo" src="logo.jpg">
+  <img class="logo" src="logo.png">
   <p class="tag">Fast Respon • Amanah • Terpercaya</p>
 
   <div id="home"></div>
@@ -64,7 +64,7 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #2563eb;backgr
       <p style="text-align:center" id="infoBayar"></p>
       <div class="total" id="totalBayar"></div>
       <p style="text-align:center">Scan QRIS di bawah ini<br>Atas nama: <b style="color:#fff">zaka market</b></p>
-      <img class="qris" src="qris.jpg">
+      <img class="qris" src="qris.png">
       <p style="text-align:center;font-size:13px">Screenshot QRIS ini kalau mau scan dari galeri. Pastikan nominalnya sesuai total di atas.</p>
       <button class="btn sudah" onclick="sudahBayar()">✅ SAYA SUDAH BAYAR</button>
       <button class="btn back" onclick="kembali()">← BATAL / KEMBALI</button>
@@ -79,11 +79,11 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #2563eb;backgr
 const WA="6285725749912";
 let order={layanan:"",paket:"",harga:"",tambahan:""};
 const data={
-"JOKI KONTAK":{foto:"1.jpg",desc:"Naikin kontak WA dengan cepat",paket:[["1 HARI","2K"],["2 HARI","3K"],["4 HARI","4K"],["5 HARI","5K"],["PERMANEN","10K"],["VIP","20K"]]},
-"JASTEB RESS":{foto:"2.jpg",desc:"Jasa sebar teks / promosi",paket:[["7 HARI","15K"],["15 HARI","20K"],["30 HARI","25K"],["PERMANEN","50K"]]},
-"JAPOST":{foto:"3.jpg",desc:"Jasa post akun / promosi",paket:[["1x POST","Rp1.000"],["5x POST","Rp4.000"]]},
-"JASHER":{foto:"4.jpg",desc:"Jasa share ke grup",paket:[["BASIC","Rp2.500"],["LUAS","Rp7.500"]]},
-"JPM":{foto:"5.jpg",desc:"Jasa promosi member",paket:[["20 MEM","5K"],["40 MEM","10K"],["55 MEM","20K"],["150 MEM","50K"]]}
+"JOKI KONTAK":{foto:"1.png",desc:"Naikin kontak WA dengan cepat",paket:[["1 HARI","2K"],["2 HARI","3K"],["4 HARI","4K"],["5 HARI","5K"],["PERMANEN","10K"],["VIP","20K"]]},
+"JASTEB RESS":{foto:"2.png",desc:"Jasa sebar teks / promosi",paket:[["7 HARI","15K"],["15 HARI","20K"],["30 HARI","25K"],["PERMANEN","50K"]]},
+"JAPOST":{foto:"3.png",desc:"Jasa post akun / promosi",paket:[["1x POST","Rp1.000"],["5x POST","Rp4.000"]]},
+"JASHER":{foto:"4.png",desc:"Jasa share ke grup",paket:[["BASIC","Rp2.500"],["LUAS","Rp7.500"]]},
+"JPM":{foto:"5.png",desc:"Jasa promosi member",paket:[["20 MEM","5K"],["40 MEM","10K"],["55 MEM","20K"],["150 MEM","50K"]]}
 };
 const home=document.getElementById('home');
 Object.keys(data).forEach(nama=>{
